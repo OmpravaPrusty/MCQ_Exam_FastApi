@@ -1,0 +1,9 @@
+sqlalchemy
+mysql-connector-python
+fastapi
+uvicorn
+pydantic
+python-dotenv
+bcrypt
+passlib[bcrypt]
+python-jose
